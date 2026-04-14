@@ -28,3 +28,13 @@ df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
 df = pd.get_dummies(df, columns=['Embarked'])
 
 print("Improved preprocessing done")
+import matplotlib.pyplot as plt
+
+
+df['Survived'].value_counts().plot(kind='bar')
+plt.title("Survival Count")
+plt.show()
+
+plt.scatter(df['Age'], df['Survived'])
+plt.title("Age vs Survival")
+plt.show()
