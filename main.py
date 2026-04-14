@@ -34,3 +34,6 @@ df['Age'].hist()
 plt.title("Age Distribution")
 plt.show()
 print(df.groupby('Sex')['Survived'].mean())
+df['FamilySize'] = 1  
+
+print("Feature engineering done")
