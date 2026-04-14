@@ -27,3 +27,10 @@ df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
 df = pd.get_dummies(df, columns=['Embarked'], drop_first=True)
 
 print("Preprocessing done")
+
+import matplotlib.pyplot as plt
+print(df['Survived'].value_counts())
+df['Age'].hist()
+plt.title("Age Distribution")
+plt.show()
+print(df.groupby('Sex')['Survived'].mean())
