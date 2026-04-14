@@ -21,3 +21,9 @@ df = pd.read_csv("data/titanic.csv")
 print(df.head())
 print(df.info())
 print(df.describe())
+
+df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
+
+df = pd.get_dummies(df, columns=['Embarked'], drop_first=True)
+
+print("Preprocessing done")
