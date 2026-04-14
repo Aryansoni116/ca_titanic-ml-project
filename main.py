@@ -38,3 +38,5 @@ plt.show()
 plt.scatter(df['Age'], df['Survived'])
 plt.title("Age vs Survival")
 plt.show()
+
+df['Is_Adult'] = df['Age'].apply(lambda x: 1 if x >= 18 else 0)
