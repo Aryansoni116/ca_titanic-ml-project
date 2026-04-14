@@ -40,3 +40,7 @@ plt.title("Age vs Survival")
 plt.show()
 
 df['Is_Adult'] = df['Age'].apply(lambda x: 1 if x >= 18 else 0)
+from sklearn.tree import DecisionTreeClassifier
+
+model = DecisionTreeClassifier(max_depth=3)
+model.fit(X_train, y_train)
