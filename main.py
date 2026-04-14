@@ -44,3 +44,6 @@ from sklearn.tree import DecisionTreeClassifier
 
 model = DecisionTreeClassifier(max_depth=3)
 model.fit(X_train, y_train)
+from sklearn.metrics import accuracy_score
+
+print("Accuracy:", accuracy_score(y_test, y_pred))
