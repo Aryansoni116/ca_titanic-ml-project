@@ -21,3 +21,10 @@ df = pd.read_csv("data/titanic.csv")
 print(df.head())
 print(df.info())
 print(df.describe())
+
+df.fillna(df.mean(numeric_only=True), inplace=True)
+
+df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
+df = pd.get_dummies(df, columns=['Embarked'])
+
+print("Improved preprocessing done")
